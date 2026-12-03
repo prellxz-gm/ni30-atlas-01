@@ -51,7 +51,7 @@ the latest figure available at build time is used and dated in the image.
 
 ### 4 · Moscow — Five hours with Putin, no breakthrough
 - Putin met US envoys Steve Witkoff and Jared Kushner for ~5 hours in the
-  Kremlin on Tue night (2 Dec); readout 3 Dec. No compromise:
+  Kremlin on Wed night (2 Dec); readout 3 Dec. No compromise:
   "Compromises have not yet been found" — aide Yuri Ushakov.
 - Lingua News:
   https://www.lingua-news.com/get_article.php?story_id=166&lang=en&level=C1
