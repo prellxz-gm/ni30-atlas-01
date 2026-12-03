@@ -157,7 +157,7 @@ PANELS = [
          visual=("img", "media-generation-train-0-62c18c1d-1446-4ab6-bb05-207bf929af36.png")),
     dict(num=4, kicker="4 · MOSCOW — RUSSIA",
          headline="Five hours with Putin, no breakthrough",
-         context="Five hours in the Kremlin on Tue night, no compromise on "
+         context="Five hours in the Kremlin on Wed night, no compromise on "
                  "Ukraine. “Compromises have not yet been found” — Ushakov.",
          source="SOURCE: BBC · REUTERS", badge="CONFIRMED", badge_bg=GREEN,
          visual=("band", "5 HRS", "IN THE KREMLIN")),
